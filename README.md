@@ -1,8 +1,8 @@
 # SVG World Map with labels
 
-This package includes interactive SVG map of world with the labels of 193 UN member states.
+This package includes interactive SVG map of world with the labels.
 
-[Go to Homepage](https://ahuseyn.github.io/SVG-World-Map-with-labels/)
+[Go to Homepage](https://dlworldmap.netlify.app/)
 
 ## Features:
 
@@ -13,5 +13,5 @@ This package includes interactive SVG map of world with the labels of 193 UN mem
 
 ## License:
 
-End product with labels by ahuseyn - MIT license\
+End product with labels by Rosh - MIT license\
 Source of the map: https://commons.wikimedia.org/wiki/File:BlankMap-World.svg (public domain)
